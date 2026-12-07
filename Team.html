@@ -6,6 +6,7 @@
     <title>Team</title>
     <link rel="stylesheet" href="style.css">
 </head>
+<script src="script.js"></script> 
 <body>
     <nav class="navbar">
         <div class="nav-title">
@@ -42,7 +43,215 @@
         </div>
     </nav>
     <header>
-        <h1>Who are we?</h1>
+        <h1 id="team-heading" class="team-heading">Our Team</h1>
     </header>
+    <main class="team-page" aria-labelledby="team-heading">
+
+      <!-- Team Photo Carousel -->
+      <div class="team-carousel" role="region" aria-label="Team photos">
+        <div class="carousel-controls-left">
+          <button type="button" class="carousel-btn carousel-first" aria-label="First team photo">&#171;</button>
+          <button type="button" class="carousel-btn carousel-prev" aria-label="Previous team photo">&#8249;</button>
+        </div>
+
+        <div class="carousel-viewport">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+                <img src="images/group1.jpeg" alt="Entire RED team locked in for presentation">
+            </div>
+            <div class="carousel-slide">
+                <img src="images/group2.jpeg" alt="Entire RED team dying before presentation">
+            </div>
+            <div class="carousel-slide">
+                <img src="images/group3.jpeg" alt="Entire RED team celebrating after presentation">
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-controls-right">
+          <button type="button" class="carousel-btn carousel-next" aria-label="Next team photo">&#8250;</button>
+          <button type="button" class="carousel-btn carousel-last" aria-label="Last team photo">&#187;</button>
+        </div>
+      </div>
+
+      <!-- Carousel Dots -->
+      <div class="carousel-dots" role="tablist" aria-label="Select team photo"></div>
+
+      <!-- 2x7 Team Member Grid (14 Members) -->
+      <!-- 2x7 Team Member Grid (14 Members) -->
+      <div class="team-grid">
+        <article class="member-card">
+          <img src="images/diya.jpg" alt="Portrait of Diya">
+          <div class="member-info">
+            <h3 class="member-name">Diya Rajkumar</h3>
+            <p class="member-role">Webdev &amp; Research</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:diya3.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Anushka">
+          <div class="member-info">
+            <h3 class="member-name">Anushka Ojha</h3>
+            <p class="member-role">Wet Lab &amp; Human Practices</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:anushka5.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Harita">
+          <div class="member-info">
+            <h3 class="member-name">Harita Govindaluri</h3>
+            <p class="member-role">Wet Lab</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:harita.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Shirin">
+          <div class="member-info">
+            <h3 class="member-name">Shirin Moza</h3>
+            <p class="member-role">Wet Lab &amp; Research</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:shirin.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Lavanya">
+          <div class="member-info">
+            <h3 class="member-name">Lavanya Bhattacharya</h3>
+            <p class="member-role">Research &amp; Wet Lab</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:lavanya3.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Nandini">
+          <div class="member-info">
+            <h3 class="member-name">Nandini Ashwin</h3>
+            <p class="member-role">Research</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:nandini.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Samya">
+          <div class="member-info">
+            <h3 class="member-name">Samya Nair</h3>
+            <p class="member-role">Human Practices &amp; Research</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:samya.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Nethra">
+          <div class="member-info">
+            <h3 class="member-name">T R Nethra</h3>
+            <p class="member-role">Human Practices</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:trnethra.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Adhvika">
+          <div class="member-info">
+            <h3 class="member-name">Adhvika Chikodi</h3>
+            <p class="member-role">Human Practices</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:adhvika.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Naira">
+          <div class="member-info">
+            <h3 class="member-name">Naira Anjum</h3>
+            <p class="member-role">Human Practices &amp; Graphic Design</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:naira.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Anish">
+          <div class="member-info">
+            <h3 class="member-name">Anish Advilkar</h3>
+            <p class="member-role">Hardware and Software</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:advilkaranish.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Adarsha">
+          <div class="member-info">
+            <h3 class="member-name">Adarsha Bhattacharjee</h3>
+            <p class="member-role">Hardware and Software &amp; Dry Lab</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:adarsha.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="sitck.jfif" alt="Portrait of Paavana">
+          <div class="member-info">
+            <h3 class="member-name">Paavana Padmanabhan</h3>
+            <p class="member-role">Dry Lab &amp; Human Practices</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:paavana.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="images/disha.jpeg" alt="Portrait of Disha">
+          <div class="member-info">
+            <h3 class="member-name">Disha Shetty</h3>
+            <p class="member-role">Dry Lab</p>
+            <div class="member-links" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/diya-rajkumar-29a453400" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:disha3.mitmpl2025@learner.manipal.edu" aria-label="Email">@</a>
+            </div>
+          </div>
+        </article>
+      </div>
+        </article>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
