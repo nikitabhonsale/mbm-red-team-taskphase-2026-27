@@ -125,6 +125,39 @@ nav.navbar {
   margin-bottom: 1.75rem;
 }
 
+.silk-introduction {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 3vw, 2.5rem);
+  box-sizing: border-box;
+}
+
+.silk-description h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2.35rem);
+  line-height: 1.2;
+  margin: clamp(1.25rem, 2.8vw, 2.2rem) 0 clamp(0.75rem, 1.5vw, 1.15rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.silk-description h2:first-child {
+  margin-top: 0;
+}
+
+.silk-description ul {
+  margin: 0 0 clamp(1.25rem, 2.5vw, 2rem);
+  padding-left: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.silk-description li {
+  font-size: clamp(1rem, 1.45vw, 1.35rem);
+  line-height: 1.5;
+  margin-bottom: clamp(0.65rem, 1.3vw, 1rem);
+  overflow-wrap: break-word;
+}
+
 /* Carousel */
 .team-carousel {
   display: flex;
