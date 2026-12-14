@@ -1,10 +1,10 @@
 :root {
-  --bg-color: #FFFDEB;
-  --text-color: #6E1A37;
-  --box-bg: #D5E7B5;
-  --nav-bg: #CE2626;
+  --bg-color: #006B78;
+  --text-color: #faf4c6;
+  --box-bg: #e5b295;
+  --nav-bg: #085164;
   --nav-hover: #CE2626;
-  --accent: #72BAA9;
+  --accent: #e5b295;
 }
 
 * {
@@ -15,7 +15,10 @@
 
 body {
   font-family: 'Open Sans', sans-serif;
-  background-color: var(--bg-color);
+  background-color: #0e6b78; /* Fallback color matching the teal background */
+  background-image: url("images/bg.png");
+  background-repeat: repeat; /* Tiles horizontally and vertically */
+  background-size: 420px auto; /* Adjust pattern scale as needed */
   color: var(--text-color);
   margin: 30px;
   padding-top: 84px;
@@ -35,6 +38,11 @@ nav.navbar {
   padding: 0 30px;
   z-index: 1000;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+nav.navbar.navbar--hidden {
+  transform: translateY(-100%);
 }
 
 .nav-links {
@@ -62,9 +70,10 @@ nav.navbar {
   background-color: var(--accent);
 }
 
-.navbar a.active {
+.navbar a.active,
+.mobile-menu a.active {
   background-color: var(--accent);
-  color: #D5E7B5;
+  color: #000000;
 }
 
 .dropdown {
@@ -76,12 +85,16 @@ nav.navbar {
   position: absolute;
   background-color: var(--nav-hover);
   min-width: 180px;
+  border-radius: 12px;
+  overflow: hidden;
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-  top: 100%;
+  top: calc(100% + 6px);
   left: 0;
+  z-index: 1001;
 }
 
-.dropdown:hover .dropdown-content {
+.dropdown:hover .dropdown-content,
+.dropdown.is-open .dropdown-content {
   display: block;
 }
 
@@ -90,9 +103,87 @@ nav.navbar {
   border-bottom: 1px solid #2c3e50;
 }
 
+.dropdown-content a:last-child {
+  border-bottom: none;
+}
+
 .dropdown-content a:hover {
   background-color: var(--accent);
   padding-left: 20px;
+}
+
+/* 3-vertical-dots mobile overflow menu */
+.mobile-overflow {
+  display: none;
+  position: relative;
+}
+
+.dots-btn {
+  background: transparent;
+  color: #D5E7B5;
+  border: none;
+  font-size: 1.6rem;
+  line-height: 1;
+  padding: 12px 14px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.dots-btn:hover {
+  background-color: var(--accent);
+}
+
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: 220px;
+  background-color: var(--nav-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  z-index: 1002;
+}
+
+.mobile-menu.is-open {
+  display: block;
+}
+
+.mobile-menu a {
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(213, 231, 181, 0.18);
+}
+
+.mobile-menu a:last-child {
+  border-bottom: none;
+}
+
+.mobile-menu .dropdown-content {
+  position: static;
+  box-shadow: none;
+  border-radius: 0;
+  background-color: rgba(0, 0, 0, 0.16);
+}
+
+.mobile-menu .dropdown-content a {
+  padding-left: 30px;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  nav.navbar {
+    padding: 4px 16px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-overflow {
+    display: block;
+  }
 }
 
 .container {
@@ -110,7 +201,7 @@ nav.navbar {
   flex: 1;
 }
 
-/* ===== OUR TEAM PAGE ===== */
+/* TEAM PAGE */
 .team-page {
   max-width: 1320px;
   margin: 0 auto;
