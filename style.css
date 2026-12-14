@@ -76,12 +76,16 @@ nav.navbar {
   position: absolute;
   background-color: var(--nav-hover);
   min-width: 180px;
+  border-radius: 12px;
+  overflow: hidden;
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-  top: 100%;
+  top: calc(100% + 6px);
   left: 0;
+  z-index: 1001;
 }
 
-.dropdown:hover .dropdown-content {
+.dropdown:hover .dropdown-content,
+.dropdown.is-open .dropdown-content {
   display: block;
 }
 
@@ -90,9 +94,87 @@ nav.navbar {
   border-bottom: 1px solid #2c3e50;
 }
 
+.dropdown-content a:last-child {
+  border-bottom: none;
+}
+
 .dropdown-content a:hover {
   background-color: var(--accent);
   padding-left: 20px;
+}
+
+/* 3-vertical-dots mobile overflow menu */
+.mobile-overflow {
+  display: none;
+  position: relative;
+}
+
+.dots-btn {
+  background: transparent;
+  color: #D5E7B5;
+  border: none;
+  font-size: 1.6rem;
+  line-height: 1;
+  padding: 12px 14px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.dots-btn:hover {
+  background-color: var(--accent);
+}
+
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: 220px;
+  background-color: var(--nav-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  z-index: 1002;
+}
+
+.mobile-menu.is-open {
+  display: block;
+}
+
+.mobile-menu a {
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(213, 231, 181, 0.18);
+}
+
+.mobile-menu a:last-child {
+  border-bottom: none;
+}
+
+.mobile-menu .dropdown-content {
+  position: static;
+  box-shadow: none;
+  border-radius: 0;
+  background-color: rgba(0, 0, 0, 0.16);
+}
+
+.mobile-menu .dropdown-content a {
+  padding-left: 30px;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  nav.navbar {
+    padding: 4px 16px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-overflow {
+    display: block;
+  }
 }
 
 .container {
@@ -110,7 +192,7 @@ nav.navbar {
   flex: 1;
 }
 
-/* ===== OUR TEAM PAGE ===== */
+/* TEAM PAGE */
 .team-page {
   max-width: 1320px;
   margin: 0 auto;
