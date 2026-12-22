@@ -598,8 +598,15 @@ nav.navbar.navbar--hidden {
     margin-left: 0;
   }
 
+  .footer-sponsors {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
   .sponsor-logos {
     justify-content: flex-start;
+    width: 100%;
   }
 }
 
