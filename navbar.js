@@ -5,13 +5,16 @@
 
     const navItemsHTML = `
       <a href="index.html" data-page="index.html">Home</a>
-      <a href="Team.html" data-page="Team.html">Team</a>
       <div class="dropdown">
         <a href="#" class="dropdown-trigger" aria-expanded="false">Project &#9660;</a>
         <div class="dropdown-content">
           <a href="Description.html" data-page="Description.html">Description</a>
+          <a href="Design.html" data-page="Design.html">Design</a>
           <a href="Engineering.html" data-page="Engineering.html">Engineering</a>
+          <a href="ProofOfConcept.html" data-page="ProofOfConcept.html">Proof of Concept</a>
           <a href="Results.html" data-page="Results.html">Results</a>
+          <a href="Implementation.html" data-page="Implementation.html">Implementation</a>
+          <a href="Safety.html" data-page="Safety.html">Safety</a>
           <a href="Contribution.html" data-page="Contribution.html">Contribution</a>
         </div>
       </div>
@@ -19,6 +22,7 @@
         <a href="#" class="dropdown-trigger" aria-expanded="false">Wet Lab &#9660;</a>
         <div class="dropdown-content">
           <a href="Notebook.html" data-page="Notebook.html">Notebook</a>
+          <a href="LabSafety.html" data-page="LabSafety.html">Lab Safety</a>
           <a href="Experiment.html" data-page="Experiment.html">Experiment</a>
         </div>
       </div>
@@ -29,7 +33,21 @@
           <a href="Software.html" data-page="Software.html">Software</a>
         </div>
       </div>
-      <a href="HP.html" data-page="HP.html">Human Practices</a>
+      <div class="dropdown">
+        <a href="#" class="dropdown-trigger" aria-expanded="false">Engagement &#9660;</a>
+        <div class="dropdown-content">
+          <a href="HP.html" data-page="HP.html">Human Practices</a>
+          <a href="Sustainability.html" data-page="Sustainability.html">Sustainability</a>
+          <a href="Collaboration.html" data-page="Collaboration.html">Collaboration</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <a href="#" class="dropdown-trigger" aria-expanded="false">Team &#9660;</a>
+        <div class="dropdown-content">
+          <a href="Team.html" data-page="Team.html">Team</a>
+          <a href="Sponsors.html" data-page="Sponsors.html">Sponsors</a>
+        </div>
+      </div>
     `;
 
     placeholder.innerHTML = `

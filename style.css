@@ -214,6 +214,168 @@ nav.navbar.navbar--hidden {
   flex: 1;
 }
 
+/* Table of Contents */
+html {
+  scroll-behavior: smooth;
+}
+
+.page-layout {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.page-layout > section,
+.page-layout > main {
+  min-width: 0;
+  flex: 1;
+}
+
+.toc {
+  order: -1; /* Always on top in mobile view */
+  position: sticky;
+  top: var(--toc-top, 82px);
+  z-index: 900;
+  background-color: var(--nav-bg); /* Solid background on mobile: no text bleed-through */
+  color: var(--text-color);
+  border: 2px solid var(--text-color);
+  border-radius: 12px;
+  padding: 0.9rem 1.2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: opacity 0.22s ease, transform 0.22s ease, top 0.22s ease;
+}
+
+.toc-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--text-color);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+.toc-toggle::after {
+  content: "▾";
+  font-size: 1.1rem;
+  transition: transform 0.2s ease;
+}
+
+.toc.is-collapsed .toc-toggle::after {
+  transform: rotate(-90deg);
+}
+
+.toc.is-collapsed .toc-list {
+  display: none;
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0.75rem 0 0;
+  border-top: 2px solid rgba(250, 244, 198, 0.3);
+  max-height: 55vh;
+  overflow-y: auto;
+  overscroll-behavior: contain; /* prevents scrolling inside TOC from scrolling page */
+}
+
+.toc-item {
+  margin: 0.45rem 0;
+}
+
+.toc-item--sub {
+  padding-left: 1rem;
+  font-size: 0.95em;
+}
+
+.toc a {
+  display: block;
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.15rem 0;
+  transition: color 0.2s ease;
+}
+
+.toc a:hover,
+.toc a.is-active {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* Mobile: only hide when collapsed and scrolling down */
+@media (max-width: 959px) {
+  .toc.toc--hidden {
+    opacity: 0;
+    transform: translateY(-14px);
+    pointer-events: none;
+  }
+}
+
+/* Desktop: left-hand sticky sidebar matching .content-card */
+@media (min-width: 960px) {
+  .page-layout {
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+  }
+
+  .toc {
+    order: 0;
+    grid-column: 1;
+    grid-row: 1;
+    position: sticky;
+    top: 90px;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    background-color: rgba(8, 81, 100, 0.5); /* matches .content-card */
+    padding: 1.5rem;
+    max-height: calc(100vh - 110px);
+    overflow-y: auto;
+  }
+
+  .page-layout > section,
+  .page-layout > main {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .toc-toggle {
+    cursor: default;
+    pointer-events: none;
+  }
+
+  .toc-toggle::after {
+    display: none;
+  }
+
+  .toc.is-collapsed .toc-list {
+    display: block;
+  }
+
+  .toc-list {
+    max-height: none;
+    overflow: visible;
+  }
+}
+
+/* Fallback offset for direct #hash jumps and browser history navigation */
+.page-layout h2[id],
+.page-layout h3[id],
+.content-card[id] {
+  scroll-margin-top: 96px;
+}
+
 /* TEAM PAGE */
 .team-page {
   max-width: 1320px;
